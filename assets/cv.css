@@ -1,8 +1,8 @@
-/* The print version is also the source for the downloadable one-page CV. */
+/* A4 print layout for the academic profile. */
 @page { size: A4; margin: 16mm 17mm; }
 body { font: 10.75pt/1.44 var(--sans); print-color-adjust: exact; }
 .wrap, .layout, aside, .header-inner, address, main { width: 100%; max-width: none; margin: 0; padding: 0; }
-.skip, nav, footer, .portrait, .position, address a:not(.email), svg, #about, h2::after { display: none; }
+.skip, nav, footer, .portrait, .position, address > :not(.email), svg, #about, h2::after { display: none; }
 .masthead, aside { position: static; border: 0; }
 .header-inner, aside { display: flex; align-items: baseline; justify-content: space-between; min-height: 0; }
 h1 { font-size: 25pt; letter-spacing: -.035em; }
@@ -18,22 +18,20 @@ address .email { display: inline; }
 main { display: flex; flex-direction: column; }
 section, section + section { margin: 0; }
 #research { order: 1; }
-#methods { order: 2; }
 #education { order: 3; }
 #experience { order: 4; }
 #independent { order: 5; }
 #industry { order: 6; }
 h2 { display: block; font-size: 15.5pt; letter-spacing: -.025em; margin: 13pt 0 6pt; padding-bottom: 3pt; border-bottom: .6pt solid #a8bacb; }
-#research h2, #methods h2, .additional h3 {
+#research h2, .additional h3 {
   display: inline;
   border: 0;
   font: 600 10.4pt var(--sans);
   letter-spacing: normal;
   margin-right: 5pt;
 }
-#research, #methods, .additional { display: grid; grid-template-columns: 105pt 1fr; align-items: baseline; }
+#research, .additional { display: grid; grid-template-columns: 105pt 1fr; align-items: baseline; }
 #research { margin-top: 11pt; }
-#methods { margin-top: 4pt; }
 main ul, li { display: inline; padding: 0; }
 li + li::before { content: " · "; color: var(--blue); }
 .additional li + li::before, .interests li:nth-child(3)::before,
